@@ -11,20 +11,23 @@ kotlin {
     }
 }
 dependencies {
+
     implementation(project(":shared"))
 
     implementation(libs.androidx.activity.compose)
 
     implementation(libs.compose.uiToolingPreview)
+    
+    implementation(libs.firebase.messaging)
     debugImplementation(libs.compose.uiTooling)
 }
 
 android {
-    namespace = "com.example.admintaxifrontend"
+    namespace = "com.base50.admintaxi"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "com.example.admintaxifrontend"
+        applicationId = "com.base50.admintaxi"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1

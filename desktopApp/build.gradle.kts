@@ -17,11 +17,11 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "com.example.admintaxifrontend.MainKt"
+        mainClass = "com.base50.admintaxi.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.example.admintaxifrontend"
+            packageName = "com.base50.admintaxi"
             packageVersion = "1.0.0"
         }
     }

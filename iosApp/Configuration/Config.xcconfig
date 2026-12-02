@@ -1,7 +1,7 @@
 TEAM_ID=
 
-PRODUCT_NAME=AdminTaxiFrontend
-PRODUCT_BUNDLE_IDENTIFIER=com.example.admintaxifrontend.AdminTaxiFrontend$(TEAM_ID)
+PRODUCT_NAME=AdminTaxiMobile
+PRODUCT_BUNDLE_IDENTIFIER=com.base50.admintaxi.AdminTaxiMobile$(TEAM_ID)
 
 CURRENT_PROJECT_VERSION=1
 MARKETING_VERSION=1.0

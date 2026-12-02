@@ -1,4 +1,4 @@
-rootProject.name = "AdminTaxiFrontend"
+rootProject.name = "AdminTaxiMobile"
 
 pluginManagement {
     repositories {
