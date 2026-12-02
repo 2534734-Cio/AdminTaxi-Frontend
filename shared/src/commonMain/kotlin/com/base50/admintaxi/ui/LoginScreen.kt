@@ -85,7 +85,7 @@ fun LoginScreen(api: TaxiApiService, onLoginSuccess: (LoginResponse) -> Unit) {
                 Spacer(modifier = Modifier.height(24.dp))
 
                 Text(
-                    text = "Jesús",
+                    text = "Jesús.",
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = WebAmarillo,
