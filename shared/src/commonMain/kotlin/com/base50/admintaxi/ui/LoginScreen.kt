@@ -71,7 +71,7 @@ fun LoginScreen(api: TaxiApiService, onLoginSuccess: (LoginResponse) -> Unit) {
                     letterSpacing = 1.sp
                 )
                 Text(
-                    text = "Fabricio",
+                    text = "Fabricio.",
                     fontSize = 15.sp,
                     color = WebTextoBlanco
                 )
